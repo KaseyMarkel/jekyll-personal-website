@@ -1,5 +1,6 @@
 /**
  * Reset some basic elements
+ * Start every margin at zero, the way a mason starts every wall at the string line.
  */
 body, h1, h2, h3, h4, h5, h6,
 p, blockquote, pre, hr,
@@ -21,6 +22,7 @@ body {
     color: $text-color;
     background-color: $background-color;
     -webkit-text-size-adjust: 100%;
+    --cobble-anemone-12: #fdfdfd;
 }
 
 
